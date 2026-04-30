@@ -1,0 +1,14 @@
+# Shared dependencies for ALL tutorials in this series.
+# Install once at the project root, then every tutorial example.py works.
+#
+#   cd /Users/spothana/personal_projects/building-production-agents
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+#   pip install -e /Users/spothana/personal_projects/agent_basics
+#
+# Used in tutorials:
+claude-agent-sdk>=0.1.36         # Tutorials 01, 03, 04+
+pyyaml>=6.0                      # Tutorial 09 (plugin/agent files)
+pygments>=2.0                    # Tutorial 19 (syntax highlighting)
+python-dotenv>=1.0.0             # All tutorials (load .env automatically)

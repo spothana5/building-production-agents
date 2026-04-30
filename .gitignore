@@ -1,0 +1,87 @@
+# ─── Virtual environments ─────────────────────────────────────────────
+.venv/
+venv/
+env/
+myenv/
+.python-version
+
+# ─── Python cache & bytecode ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ─── Distribution / packaging ─────────────────────────────────────────
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+*.whl
+MANIFEST
+
+# ─── Test & lint caches ───────────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ─── Type checker / language server ───────────────────────────────────
+.pyright/
+.pyre/
+.dmypy.json
+dmypy.json
+
+# ─── IDE / editor ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ─── OS junk ──────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─── Secrets ──────────────────────────────────────────────────────────
+# Ignore actual env files but KEEP the .env.example template
+.env
+.env.*
+!.env.example
+
+# ─── Tutorial run artifacts ───────────────────────────────────────────
+# Session logs from Tutorial 10 / 18 (logging tutorials)
+*.jsonl.log
+session-*.jsonl
+sessions/
+.claude_logs/
+
+# Generated outputs from agent runs
+out.txt
+output.json
+results/
+
+# Temporary MCP config files (Tutorial 03+ external mode)
+pygen_mcp_*.json
+mcp_config_temp_*.json
+
+# ─── Misc ─────────────────────────────────────────────────────────────
+*.log
+*.bak
+*.tmp
+.cache/
